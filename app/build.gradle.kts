@@ -53,4 +53,6 @@ dependencies {
 
     implementation("androidx.camera:camera-view:${camerax_version}")
     implementation("androidx.camera:camera-extensions:${camerax_version}")
+
+    implementation("org.maplibre.gl:android-sdk:11.11.0")
 }
