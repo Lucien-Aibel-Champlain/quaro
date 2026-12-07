@@ -1,0 +1,6 @@
+> git clone https://github.com/mapsforge/mapsforge.git
+> export ANDROID_HOME="path/to/sdk"
+path HAS to be the absolute path. whatever's in local.properties for a working project in Android Studio, which for me was /home/great-wizard-lunevrax/Android/Sdk
+cd into the mapsforge directory
+> ./gradlew publishToMavenLocal
+now it should work; the changes made to the project files were adding mavenLocal() to settings.gradle.kts, in both dependancy and plugin management blocks. Then you can import in the regular build.gradle.kts :app

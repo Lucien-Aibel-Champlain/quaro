@@ -54,5 +54,11 @@ dependencies {
     implementation("androidx.camera:camera-view:${camerax_version}")
     implementation("androidx.camera:camera-extensions:${camerax_version}")
 
-    implementation("org.maplibre.gl:android-sdk:11.11.0")
+    implementation("org.mapsforge:mapsforge-core:master-SNAPSHOT@jar")
+    implementation("org.mapsforge:mapsforge-map:master-SNAPSHOT@jar")
+    implementation("org.mapsforge:mapsforge-map-reader:master-SNAPSHOT@jar")
+    implementation("org.mapsforge:mapsforge-themes:master-SNAPSHOT@jar")
+
+    implementation("org.mapsforge:mapsforge-map-android:master-SNAPSHOT@jar")
+    implementation("com.caverock:androidsvg:1.4")
 }
